@@ -7,7 +7,7 @@ a competent scorer cannot violate:
 
 | Assertion type | Severity | Example |
 |---|---|---|
-| **Structural** | fail | Output parses as JSON; all fields present; score is an integer 0–100 |
+| **Structural** | fail | Output parses as JSON; all fields present; score is an integer 0–100; cover-note length checks apply only to viable matches (score ≥25) |
 | **Score band** | fail | A hand-built strong-fit posting scores ≥65; an unrelated profession scores ≤25 |
 | **Ordering** | fail | strong-fit > partial-fit > non-fit, every run |
 | **Stability** | warn | Same posting scored 3×; spread >20 points flags an under-constrained prompt |

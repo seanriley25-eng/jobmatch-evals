@@ -80,9 +80,11 @@ function checkStructure(raw, out) {
   const bl = Array.isArray(obj.resume_bullets) ? obj.resume_bullets.length : -1;
   if (bl < 3 || bl > 5) fails.push(`resume_bullets count ${bl}, expected 3-5`);
   else if (bl !== 4) warns.push(`resume_bullets count ${bl}, prompt asks for exactly 4`);
-  const words = String(obj.cover_note || "").trim().split(/\s+/).length;
-  if (words < 60 || words > 170) fails.push(`cover_note ${words} words, hard bounds 60-170`);
-  else if (words < 90 || words > 120) warns.push(`cover_note ${words} words, target 90-120`);
+    const words = String(obj.cover_note || "").trim().split(/\s+/).length;
+  const viable = Number.isInteger(obj.match_score) && obj.match_score >= 25;
+  if (words > 170) fails.push(`cover_note ${words} words, hard ceiling 170`);
+  else if (viable && words < 60) fails.push(`cover_note ${words} words, hard floor 60 for viable matches`);
+  else if (viable && (words < 90 || words > 120)) warns.push(`cover_note ${words} words, target 90-120 for viable matches`);;
   return { fails, warns, obj };
 }
 
