@@ -1,0 +1,9 @@
+{
+  "name": "jobmatch-evals",
+  "version": "1.0.0",
+  "description": "Evaluation harness for the Job Match Lab LLM scorer — structural, band, ordering, stability, and injection-resistance assertions",
+  "scripts": {
+    "eval": "node eval/run.js",
+    "eval:dry": "node eval/run.js --dry-run"
+  }
+}

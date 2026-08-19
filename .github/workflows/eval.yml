@@ -1,0 +1,16 @@
+name: scorer-evals
+on: [push, pull_request]
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Harness self-test (offline)
+        run: node eval/run.js --dry-run
+      - name: Live scorer evals
+        if: env.ANTHROPIC_API_KEY != ''
+        run: node eval/run.js

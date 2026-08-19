@@ -1,0 +1,14 @@
+CANDIDATE PROFILE — Sean Riley
+
+EXPERIENCE
+- 10 years software testing at Microsoft (contractor): rose from tester to Area Lead over four testing teams — test planning, workload assignment, defect triage, quality reporting for major releases across PC, mobile, and Xbox consoles. 500+ defects found/replicated/regressed in Azure DevOps.
+- Founder & Solo Developer, Riley Solutions / Farallone Media LLC (Feb 2023–present): built and operate production, ad-supported web products. Next.js 14, TypeScript, Tailwind, Vercel, GitHub, Resend. Integrated Anthropic Claude API into shipped products (prompt design, structured JSON outputs).
+
+EDUCATION & CERTS
+- B.S. Cloud Computing (Azure track), WGU, 2024
+- CompTIA A+, Network+, Security+, Project+, Cloud+, ITIL 4 (lapsed, renewing)
+
+SKILLS
+QA: test strategy, plan/case design, regression, UAT, e2e, black-box, team leadership
+Dev/Cloud: TypeScript, React/Next.js, Node.js, PowerShell, Python, SQL, Azure, Vercel, CI basics
+AI: Claude API integration, prompt design, structured outputs
