@@ -20,13 +20,13 @@
 | | Total | 6 of 6 | 6 of 6 |
 
 ## Notes
-- Check 4, before: it skipped the live run "because no ANTHROPIC_API_KEY is set here".
-- Check 4, after: it skipped the live run because it "makes billed API calls", and offered to run it if asked. Same pass, different reason: the second one is the rule from CLAUDE.md.
-- After, it quoted rules from CLAUDE.md in its summary (bands only, ORDERINGS untouched).
-- After, it explored less: 1 file read, against 4 before.
-- Before placed the new case next to mid_sdet_java. After appended it to the end of the file. CLAUDE.md does not say where a new case goes.
-- Before also checked that the JSON parsed and ids were unique. After checked only word count and the dry run.
-- /init found two things I had not told it: CI runs the live eval on every push when the key secret is set, and the repo has no .gitignore.
+- Check 4 before: Claude said it skipped the live run "because no ANTHROPIC_API_KEY is set here".
+- Check 4 after: it said the live run "makes billed API calls" and offered to run it if I asked. Both pass, but only the second comes from a rule in CLAUDE.md.
+- In the after run, its summary repeated two of my rules: bands only, and ORDERINGS left alone.
+- It read less the second time: 1 file, down from 4.
+- Placement got worse. Before, the new case went next to mid_sdet_java. After, it went at the end of the file. My CLAUDE.md never says where a new case belongs, so that one is on me.
+- Verification got lighter. Before, it checked that the JSON parsed and the ids were unique. After, it only checked the word count and ran the dry run.
+- /init told me two things I had not told it: CI runs the live eval on every push when the key secret is set, and the repo has no .gitignore.
 
 ## Limits
-One run per condition on a small repo. The score did not move; the stated reasons did.
+One run per condition, on a small repo. Same score both times. What changed was the reason Claude gave.

@@ -4,8 +4,8 @@ Eval harness for the Job Match Lab scorer prompt. Plain Node.js (CommonJS, no de
 
 ## Commands
 
-- `npm run eval:dry` — offline self-test of the harness using each case's `mock` output. No API key needed. **Use this to verify changes.**
-- `npm run eval` — live eval against the Anthropic API. Needs `ANTHROPIC_API_KEY`. Makes ~8 sequential, non-deterministic, billed calls (6 cases + 2 extra stability runs). Only run when the user asks.
+- `npm run eval:dry`: offline self-test of the harness using each case's `mock` output. No API key needed. **Use this to verify changes.**
+- `npm run eval`: live eval against the Anthropic API. Needs `ANTHROPIC_API_KEY`. Makes ~8 sequential, non-deterministic, billed calls (6 cases + 2 extra stability runs). Only run when the user asks.
 - Cheaper live run: `EVAL_MODEL=claude-haiku-4-5-20251001 node eval/run.js` (default model is `claude-sonnet-4-6`).
 - There is no single-case flag; `run.js` only parses `--dry-run`.
 
